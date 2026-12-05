@@ -1,2 +1,3 @@
 # 1st-project
-my first work on github
+my first work on Github
+Author - Shubham Thakur
